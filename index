@@ -122,7 +122,7 @@ let cuenta = setInterval(function() {
     document.getElementById("contador").textContent =
       "Si no se abrió, presiona el botón verde.";
 
-    if (!enlace.href.endsWith("https://chat.whatsapp.com/IVDZFUnpiIqG470klWniiu?s=cl&p=i&mlu=4&ilr=4&iam=2")) {
+    if (!enlace.href.endsWith("/TU CODIGO")) {
       window.location.href = enlace.href;
     }
   }
